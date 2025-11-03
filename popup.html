@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Policy Peeker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title">Policy Peeker</div>
+      <select id="langSelect" title="Language">
+        <option value="en">English</option>
+        <option value="es">Español</option>
+      </select>
+    </header>
+
+    <main>
+      <button id="scanButton">Scan Page</button>
+      <div id="status"></div>
+
+      <div id="resultArea" class="hidden">
+        <div id="summaryParagraph" class="summary"></div>
+        <ul id="bullets" class="bullets"></ul>
+        <div id="rating" class="rating"></div>
+        <div class="actions">
+          <button id="downloadBtn" title="Download result">⬇️ Download</button>
+        </div>
+      </div>
+
+      <div id="offline" class="hidden offlineBox">⚠️ Cannot connect to internet</div>
+
+      <section id="historySection">
+        <div class="historyHeader">
+          <div>History</div>
+          <button id="clearHistoryBtn" title="Clear history">Clear</button>
+        </div>
+        <ul id="historyList" class="historyList"></ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
